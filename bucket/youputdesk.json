@@ -1,17 +1,17 @@
 {
-    "version": "0.5.4",
+    "version": "0.5.5",
     "description": "Desktop app for YouTube Music with an equalizer, synced lyrics, themes, a tray mini player and global hotkeys",
     "homepage": "https://roderio.github.io/youputdesk/",
     "license": "Apache-2.0",
     "notes": "YouputDesk's sign-in and settings are kept in $persist_dir and survive updates.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/roderio/youputdesk/releases/download/v0.5.4/YouputDesk-0.5.4-portable-x64.exe#/YouputDesk.exe",
-            "hash": "b6c6076cb07b22df817925f149d1add2ca9c61953a15bfe9646a1e079c47921d"
+            "url": "https://github.com/roderio/youputdesk/releases/download/v0.5.5/YouputDesk-0.5.5-portable-x64.exe#/YouputDesk.exe",
+            "hash": "1cd43c5ae59bf08040d6636ab7b2f15accaee72131555530c480613dc5a0de5e"
         },
         "arm64": {
-            "url": "https://github.com/roderio/youputdesk/releases/download/v0.5.4/YouputDesk-0.5.4-portable-arm64.exe#/YouputDesk.exe",
-            "hash": "52e281a9dbd46d12523d3a2707fb9bf61979868342363a715b128d5506971e54"
+            "url": "https://github.com/roderio/youputdesk/releases/download/v0.5.5/YouputDesk-0.5.5-portable-arm64.exe#/YouputDesk.exe",
+            "hash": "69c866c4bd6717d8458420db1f123e76e6f3e5d07f021ebaad65b70b8b662072"
         }
     },
     "shortcuts": [
